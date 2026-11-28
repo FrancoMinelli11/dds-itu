@@ -1,0 +1,3 @@
+enum Tema {
+    CLARO, OSCURO
+}
